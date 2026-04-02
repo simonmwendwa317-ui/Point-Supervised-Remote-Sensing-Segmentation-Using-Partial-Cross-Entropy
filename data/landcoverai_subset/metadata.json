@@ -1,0 +1,27 @@
+{
+  "full_data_root": "/home/sitechx/Music/Partial_cross_entropy/data/landcoverai/full",
+  "images_dir": "/home/sitechx/Music/Partial_cross_entropy/data/landcoverai/full/images",
+  "masks_dir": "/home/sitechx/Music/Partial_cross_entropy/data/landcoverai/full/masks",
+  "patch_size": 192,
+  "split_targets": {
+    "train": 192,
+    "val": 48,
+    "test": 48
+  },
+  "source_image_count": 41,
+  "image_level_split_counts": {
+    "train": 28,
+    "val": 6,
+    "test": 7
+  },
+  "label_value_mapping": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4
+  },
+  "seed": 42,
+  "min_classes": 2,
+  "min_foreground_ratio": 0.01
+}

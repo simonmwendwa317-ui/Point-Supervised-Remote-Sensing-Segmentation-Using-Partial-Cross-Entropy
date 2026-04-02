@@ -1,0 +1,9 @@
+experiment,variant,best_val_miou,test_miou,test_pixel_acc,best_epoch,checkpoint
+exp1,n_points=10,0.1766,0.1574,0.4836,5,/home/sitechx/Music/Partial_cross_entropy/submission/outputs/exp1_npts_10_best.pt
+exp1,n_points=50,0.1907,0.1692,0.5267,5,/home/sitechx/Music/Partial_cross_entropy/submission/outputs/exp1_npts_50_best.pt
+exp1,n_points=100,0.1924,0.1664,0.5358,5,/home/sitechx/Music/Partial_cross_entropy/submission/outputs/exp1_npts_100_best.pt
+exp1,n_points=200,0.2000,0.1688,0.5432,5,/home/sitechx/Music/Partial_cross_entropy/submission/outputs/exp1_npts_200_best.pt
+exp1,n_points=500,0.1991,0.1613,0.5323,5,/home/sitechx/Music/Partial_cross_entropy/submission/outputs/exp1_npts_500_best.pt
+exp2,exp2_partial_ce,0.1924,0.1664,0.5358,5,/home/sitechx/Music/Partial_cross_entropy/submission/outputs/exp2_partial_ce_best.pt
+exp2,exp2_focal_gamma_0_5,0.1931,0.1683,0.5332,4,/home/sitechx/Music/Partial_cross_entropy/submission/outputs/exp2_focal_gamma_0_5_best.pt
+exp2,exp2_focal_gamma_2_0,0.1917,0.1653,0.5299,5,/home/sitechx/Music/Partial_cross_entropy/submission/outputs/exp2_focal_gamma_2_0_best.pt

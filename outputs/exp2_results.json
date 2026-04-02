@@ -1,0 +1,191 @@
+[
+  {
+    "config": {
+      "n_points": 100,
+      "point_strategy": "uniform",
+      "lr": 0.0003,
+      "pretrained": false,
+      "model": "Unet(mobilenet_v2)",
+      "exp_name": "exp2_partial_ce",
+      "use_focal": false,
+      "gamma": 0.0
+    },
+    "dataset": {
+      "root": "/home/sitechx/Music/Partial_cross_entropy/submission/data/landcoverai_subset",
+      "train_samples": 192,
+      "val_samples": 48,
+      "test_samples": 48
+    },
+    "history": {
+      "train_loss": [
+        1.5612757901350658,
+        1.3858800133069356,
+        1.2740724633137386,
+        1.1977734466393788,
+        1.1927782197793324
+      ],
+      "val_loss": [
+        1.495155394077301,
+        1.3419355352719624,
+        1.1872023542722066,
+        1.1059528787930806,
+        1.080635021130244
+      ],
+      "val_miou": [
+        0.09831425974786442,
+        0.16338065867192256,
+        0.18579195426211637,
+        0.19229176440162835,
+        0.19241478237880583
+      ],
+      "val_pixel_acc": [
+        0.45753083405671297,
+        0.5200896086516203,
+        0.5817266393590856,
+        0.6118593569155093,
+        0.6157944290726273
+      ]
+    },
+    "best_val_miou": 0.19241478237880583,
+    "best_epoch": 5,
+    "test_metrics": {
+      "loss": 1.2582306067148845,
+      "miou": 0.1664331717812595,
+      "pixel_acc": 0.5358298972800926,
+      "class_iou": [
+        0.4579607832670528,
+        0.01706386644242996,
+        0.3409499575557107,
+        0.00019859395480001588,
+        0.015992657686303983
+      ]
+    },
+    "checkpoint": "/home/sitechx/Music/Partial_cross_entropy/submission/outputs/exp2_partial_ce_best.pt"
+  },
+  {
+    "config": {
+      "n_points": 100,
+      "point_strategy": "uniform",
+      "lr": 0.0003,
+      "pretrained": false,
+      "model": "Unet(mobilenet_v2)",
+      "exp_name": "exp2_focal_gamma_0_5",
+      "use_focal": true,
+      "gamma": 0.5
+    },
+    "dataset": {
+      "root": "/home/sitechx/Music/Partial_cross_entropy/submission/data/landcoverai_subset",
+      "train_samples": 192,
+      "val_samples": 48,
+      "test_samples": 48
+    },
+    "history": {
+      "train_loss": [
+        1.3984298606713612,
+        1.210700546701749,
+        1.0933391898870468,
+        1.021727941930294,
+        1.0204348514477413
+      ],
+      "val_loss": [
+        1.3029586275418599,
+        1.1579818328221638,
+        1.013282189766566,
+        0.93653804063797,
+        0.9201825062433878
+      ],
+      "val_miou": [
+        0.09907184656001819,
+        0.1630042757300984,
+        0.18598709304225097,
+        0.19312529065045753,
+        0.1921942808713524
+      ],
+      "val_pixel_acc": [
+        0.4647352430555556,
+        0.5414875171802662,
+        0.5868343777126737,
+        0.6093292236328125,
+        0.6085001627604166
+      ]
+    },
+    "best_val_miou": 0.19312529065045753,
+    "best_epoch": 4,
+    "test_metrics": {
+      "loss": 1.081534246603648,
+      "miou": 0.1682518635527789,
+      "pixel_acc": 0.5332262957537616,
+      "class_iou": [
+        0.46437606130615794,
+        0.02441728827753051,
+        0.3276742101701643,
+        0.0007962689113866454,
+        0.023995489098655082
+      ]
+    },
+    "checkpoint": "/home/sitechx/Music/Partial_cross_entropy/submission/outputs/exp2_focal_gamma_0_5_best.pt"
+  },
+  {
+    "config": {
+      "n_points": 100,
+      "point_strategy": "uniform",
+      "lr": 0.0003,
+      "pretrained": false,
+      "model": "Unet(mobilenet_v2)",
+      "exp_name": "exp2_focal_gamma_2_0",
+      "use_focal": true,
+      "gamma": 2.0
+    },
+    "dataset": {
+      "root": "/home/sitechx/Music/Partial_cross_entropy/submission/data/landcoverai_subset",
+      "train_samples": 192,
+      "val_samples": 48,
+      "test_samples": 48
+    },
+    "history": {
+      "train_loss": [
+        1.0236872136592865,
+        0.8616289546092352,
+        0.7514074618617693,
+        0.6844151516755422,
+        0.6742733555535475
+      ],
+      "val_loss": [
+        0.9106939832369486,
+        0.7322997152805328,
+        0.658248504002889,
+        0.6150878568490347,
+        0.5946591595808665
+      ],
+      "val_miou": [
+        0.12505996253419369,
+        0.1587614035365035,
+        0.18380211980923847,
+        0.19169601739920072,
+        0.1916975323229948
+      ],
+      "val_pixel_acc": [
+        0.4602858931929977,
+        0.5011749267578125,
+        0.5631103515625,
+        0.597402501989294,
+        0.6025113706235532
+      ]
+    },
+    "best_val_miou": 0.1916975323229948,
+    "best_epoch": 5,
+    "test_metrics": {
+      "loss": 0.7414388656616211,
+      "miou": 0.16528095094060274,
+      "pixel_acc": 0.5298846209490741,
+      "class_iou": [
+        0.46214549027429946,
+        0.028818052605522462,
+        0.320459298920773,
+        0.0008746577426224521,
+        0.014107255159796467
+      ]
+    },
+    "checkpoint": "/home/sitechx/Music/Partial_cross_entropy/submission/outputs/exp2_focal_gamma_2_0_best.pt"
+  }
+]

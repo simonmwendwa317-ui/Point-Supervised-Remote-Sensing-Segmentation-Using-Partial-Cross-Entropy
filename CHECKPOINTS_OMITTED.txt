@@ -1,0 +1,14 @@
+This email-friendly package omits the trained `.pt` checkpoint files so the archive stays under common email attachment limits.
+
+The submission still includes:
+- source code
+- requirements
+- technical report
+- experiment summaries
+- plots
+- qualitative predictions
+- the prepared real-data subset used in the experiments
+
+The omitted checkpoints are available in the full local `submission/outputs/` directory and can also be regenerated with:
+
+python run_assessment.py --epochs 5 --batch-size 8
